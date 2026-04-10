@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "id": "%s",
+  "id": "cbss",
   "version": "${version}",
 
-  "name": "Example Mod",
-  "description": "This is an example description! Tell everyone what your mod is about!",
+  "name": "Clipboard Screenshots",
+  "description": "A simple screenshot-to-clipboard mod for Babric/StationAPI.",
   "authors": [
-    "Me!"
+    "TheSharkHour"
   ],
   "contact": {
     "homepage": "https://glass-launcher.net/",
@@ -14,12 +14,12 @@
   },
 
   "license": "CC0-1.0",
-  "icon": "assets/%s/icon.png",
+  "icon": "assets/cbss/icon.png",
 
   "environment": "*",
   "entrypoints": {
     "stationapi:event_bus": [
-      "%s.events.init.InitListener"
+      "com.shark.cbss.ClipboardScreenshot"
     ],
     "stationapi:event_bus_client": [
     ],
@@ -27,7 +27,7 @@
     ]
   },
   "mixins": [
-    "%s.mixins.json"
+    "cbss.mixins.json"
   ],
 
   "depends": {
